@@ -38,7 +38,7 @@
       el("p", { class: "lead big reveal" }, "Give me your ", messy("messiest data"), ". I'll tell the ", el("span", { class: "solid" }, "diamonds from the stones"), " and turn them into growth."),
       el("div", { class: "reveal" }, links()),
       el("a", { href: "#sofar", class: "cue hand" }, "scroll ↓")),
-    el("section", { id: "sofar" },
+    el("section", { id: "sofar" }, el("p", { class: "hand reveal" }, "at a glance"),
       el("div", { class: "facts reveal" }, [["8+ years", "building data platforms across insurance, agri-tech, fintech and consumer apps"], ["Tech & project lead", "40+ engineers and students led or mentored, delivering end to end with business teams"], ["Petabytes deep", "sheer volume: per-second geospatial telemetry from thousands of farm fields, at Raven"], ["30,000+ tables wide", "sheer breadth: raw data from many source systems across an insurer, at Guardian"]].map(([n, t]) => el("div", {}, el("strong", {}, n), el("span", {}, t))))),
     el("div", { id: "work" },
       el("h2", { class: "reveal chapter" }, "Things I've built"),
