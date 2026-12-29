@@ -5,7 +5,7 @@ window.SITE = {
   cv: "", // put your PDF next to this file and write its name here, e.g. "cv.pdf"
   github: "https://github.com/kunal-aga",
   linkedin: "https://linkedin.com/in/kunal-agar",
-  email: "",
+  email: "kunal.x5500@gmail.com",
   headline: ["Data platforms built for ", "accuracy people can trust", "."],
   intro: "I build lakehouses and pipelines across insurance, agri-tech, fintech and consumer apps, with close attention to data quality, governance and clear data models.",
   stats: [
@@ -19,18 +19,18 @@ window.SITE = {
     ["modeling + governance", ["Erwin", "Dimensional modeling", "Unity Catalog", "Collibra", "Reltio", "Great Expectations"]],
     ["ai / ml", ["MCP", "LangGraph", "Databricks Genie", "TensorFlow", "PyTorch", "MLflow"]]
   ],
-  education: ["M.S. Computer Science · Colorado State University · 2024", "B.Tech. Computer Science · JNTU Hyderabad · 2019", "AWS Certified Data Engineer – Associate"],
+  education: ["M.S. Computer Science · Colorado State University", "B.Tech. Computer Science · JNTU Hyderabad", "AWS Certified Data Engineer – Associate"],
   experience: [
     { when: "2024 – now", title: "Senior Data Engineer · Guardian Life", result: "Lead a multi-year program that brings data from 50+ source applications into governed domain models on Databricks.",
-      more: ["Own data architecture: modeling, standards and design reviews.", "Build a governed semantic layer for self-service analytics with Databricks Genie."], stack: "Databricks · SQL · Python · Erwin" },
+      more: ["Set the data models, the standards and the design reviews that hold them.", "Retiring legacy reports and building toward answers people can just ask for."], stack: "Databricks · SQL · Python · Erwin" },
     { when: "2023 – 2024", title: "Data Engineer · Raven Industries", result: "Turned petabyte-scale machine telemetry shapefiles into a reusable field geometry dataset for job route optimization and more accurate cost quotes.",
-      more: ["Cut per-field weed identification from about 40 minutes to under 2 by rebuilding it as a parallel Spark workflow."], stack: "Spark · AWS EMR · Airflow · GeoPandas" },
-    { when: "2021 – 2022", title: "Senior Data Engineer & Project Lead · TMGM", result: "Took rebate reports from 15–30 minutes to near-instant by moving a legacy Java application to SQL.",
-      more: ["Led 7 engineers.", "Built a terabyte-scale data lake and data marts on AWS."], stack: "AWS · Glue · Athena · Spark SQL" },
+      more: ["Cut weed identification from about 40 minutes a field to under 2.", "Took data science to production: job complexity scored at scale, models served as APIs."], stack: "Spark · AWS EMR · Airflow · GeoPandas" },
+    { when: "2021 – 2022", title: "Senior Data Engineer & Project Lead · TMGM", result: "Took rebate reports from 15–30 minutes to near-instant by rebuilding a legacy Java application in distributed Spark SQL.",
+      more: ["Led the team from architecture to code review to mentoring.", "Built the data lake and marts the business ran on, with quality checks built in."], stack: "AWS · Glue · Athena · Spark SQL" },
     { when: "2020 – 2021", title: "Data Engineer & Project Lead · Insait Data", result: "Owned real-time market data ingestion from Kafka through Spark Structured Streaming to S3.",
-      more: ["Prepared order book time series for a CNN-LSTM forecasting model."], stack: "Kafka · Spark · TensorFlow" },
+      more: ["Turned raw order books into features a forecasting model could learn from.", "Built the training and backtesting pipelines, distributed across GPUs."], stack: "Kafka · Spark · TensorFlow" },
     { when: "2019 – 2020", title: "Data Science Engineer · Laalsa", result: "Built a cuisine classifier and customer taste profiles for personalized food recommendations.",
-      more: ["Built an app event pipeline into Elasticsearch and Kibana dashboards."], stack: "Python · Kafka · Elasticsearch · MongoDB" }
+      more: ["Traced the customer journey from tap to dashboard.", "Shaped the data models and ran the streaming underneath."], stack: "Python · Kafka · Elasticsearch · MongoDB" }
   ],
   projects: [
     { title: "FMCG distributor analytics", line: "Plain-language business answers on phones, from an ERP with no documented schema.", flow: ["ERP", "ADF", "dbt", "MCP"], page: "fmcg.html" },
@@ -69,7 +69,7 @@ window.SITE = {
       ["MCP server", "FastMCP, one read-only SQL tool"],
       ["Claude", "Questions from desktop, web or phone"]
     ],
-    results: [["100%", "of sales invoices and purchase vouchers match the ERP's own totals"], ["~2s", "agent latency"], ["<$10", "monthly cost, close to zero"], ["6–8 min", "full refresh, down from about 20"]]
+    results: [["100%", "of sales invoices and purchase vouchers match the ERP's own totals"], ["~2s", "response time in the current Claude-based build"], ["<$10", "monthly cost, close to zero"], ["6–8 min", "full refresh, down from about 20"]]
   },
   bottles: {
     title: "Plastic bottle detection",
