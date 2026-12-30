@@ -2,7 +2,7 @@
 window.SITE = {
   name: "Kunal Agarwal",
   role: "Senior Data Engineer · Philadelphia, PA",
-  cv: "", // put your PDF next to this file and write its name here, e.g. "cv.pdf"
+  cv: "Kunal_Agarwal_CV.pdf", // put your PDF next to this file and write its name here, e.g. "cv.pdf"
   github: "https://github.com/kunal-aga",
   linkedin: "https://linkedin.com/in/kunal-agar",
   email: "kunal.x5500@gmail.com",

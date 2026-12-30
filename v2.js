@@ -6,7 +6,7 @@
   // Plain graduation cap and certificate ribbon, drawn here so no school or vendor logo is needed.
   const eduIcon = cert => { const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path"); s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true"); p.setAttribute("d", cert ? "M12 3a6 6 0 1 1 0 12 6 6 0 0 1 0-12zM8.5 14 7 22l5-3 5 3-1.5-8M9.8 9l1.6 1.6L14.4 7.6" : "M2 9l10-5 10 5-10 5zM6 11.5V17c3.500 2.700 8.500 2.700 12 0v-5.500M22 9v6"); s.append(p); return s; };
   const chips = items => el("div", { class: "chips" }, items.map(i => el("span", {}, icon(i), i)));
-  const links = () => el("div", { class: "row" }, el("span", { class: "btn primary off" }, "CV coming soon"), el("a", { class: "btn", href: S.github }, icon("GitHub"), "GitHub"), el("a", { class: "btn", href: S.linkedin }, icon("LinkedIn"), "LinkedIn"), S.email ? el("a", { class: "btn", href: "mailto:" + S.email }, icon("Email"), "Email") : null);
+  const links = () => el("div", { class: "row" }, S.cv ? el("a", { class: "btn primary", href: S.cv, target: "_blank", rel: "noopener" }, "Download CV") : el("span", { class: "btn primary off" }, "CV coming soon"), el("a", { class: "btn", href: S.github }, icon("GitHub"), "GitHub"), el("a", { class: "btn", href: S.linkedin }, icon("LinkedIn"), "LinkedIn"), S.email ? el("a", { class: "btn", href: "mailto:" + S.email }, icon("Email"), "Email") : null);
   const skills = () => S.skills.map(([n, items]) => el("div", { class: "reveal" }, el("h3", {}, n), chips(items)));
   const nav = [["home", "Home"], ["work", "Projects"], ["path", "Experience"], ["about", "About"], ...(rail ? [] : [["tools", "Skills"]])];
   document.body.append(
